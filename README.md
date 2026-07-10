@@ -28,15 +28,11 @@ A machine learning project to classify news articles as **real** or **fake** usi
 - ✅ Research & Documentation
 
 ## 📸 Project Screenshots
-![Data Exploration](image(16).png)
-![Model Training](image(15).png)
+![Data Exploration](Screenshot 2026-07-11 000948.png)
+![Model Training](Screenshot 2026-07-11 001026.png)
 
-## 💡 Why This Matters for PR & Partnerships
-This project demonstrates my ability to:
-- **Research** extensively and find reliable data sources
-- **Organize** large datasets into structured databases
-- **Analyze** complex information and extract insights
-- **Document** findings in clear, comprehensive reports
+---
+*Project by Sara Hussein | IT Student | ML Enthusiast*
 
 ---
 *Project by Sara Hussein | IT Student | ML Enthusiast*
